@@ -6,9 +6,6 @@
 </head>
 
 <body>
-
-<h1>How to Calculate Maximum DPI for a Laser Engraver</h1>
-
 <p>
 This page explains how to calculate the <strong>maximum theoretical</strong> and 
 <strong>practical usable DPI</strong> for any laser engraver.
