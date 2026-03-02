@@ -1,8 +1,9 @@
+<html>
+<body>
 This page explains the concepts and formulae you need to compute the theoretical and practical maximum DPI (dots per inch) for any laser engraver. It covers optical limits (laser spot size), mechanical limits (motion step resolution), and practical recommendations (line overlap and usable DPI for clean results).
 
 ***
-<html>
-<body>
+
 <!--StartFragment--><h1 data-start="252" data-end="299">DPI Calculation — Theory, Formulae &amp; Workflow</h1>
 <p data-start="301" data-end="432">This section explains how to calculate the <strong data-start="344" data-end="367">maximum theoretical</strong> and <strong data-start="372" data-end="396">practical usable DPI</strong> for any laser engraver, using only:</p>
 <ul data-start="434" data-end="516">
@@ -91,7 +92,7 @@ This page explains the concepts and formulae you need to compute the theoretical
 <hr data-start="2450" data-end="2453">
 <h2 data-start="2455" data-end="2483">Typical Real-World Ranges</h2>
 <div class="TyagGW_tableContainer"><div tabindex="-1" class="group TyagGW_tableWrapper flex flex-col-reverse w-fit">
-Spot Size | Typical Useful DPI
+Spot Size | Typical Useful DPI <cr>
 -- | --
 0.10 mm | 200–250 DPI
 0.08 mm | 250–350 DPI
